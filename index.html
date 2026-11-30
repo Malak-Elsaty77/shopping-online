@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flona Fashion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <h2>FLONA</h2>
+      </div>
+      <div class="nav-items">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About us</a>
+        <a href="#cart">My cart <span id="count">(0)</span></a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="search">
+        <select id="choose">
+          <option value="all">All products</option>
+          <option value="clothes">Clothes</option>
+          <option value="bags">Bags</option>
+          <option value="heels">Heels</option>
+          <option value="accessories">Accessories</option>
+        </select>
+      </div>
+
+    </div>
+  </header>
+  <section class="hero" id="home">
+    <video src="8091351-uhd_4096_2160_24fps.mp4" autoplay muted loop></video>
+    <div class="shop">
+      <div class="shop-now">
+        <a href="#shop">Shop now</a>
+      </div>
+    </div>
+    </div>
+  </section>
+  <section id="shop">
+    <div class="section-container">
+      <div class="section-title">
+        <h2>Our collection</h2>
+      </div>
+      <div class="products">
+        <div class="card">
+          <div class="card-image">
+            <img src="helz.jpeg" alt="Burgundy heels">
+            <div class="persent">-15%</div>
+          </div>
+          <div class="card-info">
+            <h3 class="name">Burgundy heels</h3>
+            <small class="type">heels</small>
+            <div class="price"><del class="del">1000 EGP</del><span>850 EGP</span></div>
+          </div>
+          <div class="card-button">
+            <button>Add to cart</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <img src="bag.jpeg" alt="Leather handbag">
+          </div>
+          <div class="card-info">
+            <h3 class="name">Leather handbag</h3>
+            <small class="type">bags</small>
+            <div class="price"><span>1200 EGP</span></div>
+          </div>
+          <div class="card-button">
+            <button>Add to cart</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <img src="clothes.jpeg" alt="Silk dress">
+          </div>
+          <div class="card-info">
+            <h3 class="name">Silk dress</h3>
+            <small class="type">clothes</small>
+            <div class="price"><span>950 EGP</span></div>
+          </div>
+          <div class="card-button">
+            <button>Add to cart</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <img src="accessories.jpeg" alt="Gold necklace">
+          </div>
+          <div class="card-info">
+            <h3 class="name">Gold necklace</h3>
+            <small class="type">accessories</small>
+            <div class="price"><span>400 EGP</span></div>
+          </div>
+          <div class="card-button">
+            <button>Add to cart</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <img src="helz2.jpeg" alt="Black block heels">
+          </div>
+          <div class="card-info">
+            <h3 class="name">Black block heels</h3>
+            <small class="type">heels</small>
+            <div class="price"><span>780 EGP</span></div>
+          </div>
+          <div class="card-button">
+            <button>Add to cart</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <img src="bage-2.jpeg" alt="Mini crossbody">
+            <div class="soldout">Out of stock</div>
+          </div>
+          <div class="card-info">
+            <h3 class="name">Mini crossbody</h3>
+            <small class="type">bags</small>
+            <div class="price"><span>900 EGP</span></div>
+          </div>
+          <div class="card-button">
+            <button class="disabled">Out of stock</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <img src="clothes2.jpeg" alt="Linen blouse">
+            <div class="persent">-20%</div>
+          </div>
+          <div class="card-info">
+            <h3 class="name">Linen blouse</h3>
+            <small class="type">clothes</small>
+            <div class="price"><span class="del">650 EGP</span> <span>520 EGP</span></div>
+          </div>
+          <div class="card-button">
+            <button>Add to cart</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <img src="Accessories2.jpeg" alt="Pearl earrings">
+          </div>
+          <div class="card-info">
+            <h3 class="name">Pearl earrings</h3>
+            <small class="type">accessories</small>
+            <div class="price"><span>250 EGP</span></div>
+          </div>
+          <div class="card-button">
+            <button>Add to cart</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <img src="helz3.jpeg" alt="Nude stilettos">
+          </div>
+          <div class="card-info">
+            <h3 class="name">Nude stilettos</h3>
+            <small class="type">heels</small>
+            <div class="price"><span>820 EGP</span></div>
+          </div>
+          <div class="card-button">
+            <button>Add to cart</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <img src="bage-3.jpeg" alt="Tote bag">
+            <div class="persent">-20%</div>
+          </div>
+          <div class="card-info">
+            <h3 class="name">Tote bag</h3>
+            <small class="type">bags</small>
+            <div class="price"><span class="del">1400 EGP</span> <span>1100 EGP</span></div>
+          </div>
+          <div class="card-button">
+            <button>Add to cart</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <img src="clothes3.jpeg" alt="Pleated skirt">
+          </div>
+          <div class="card-info">
+            <h3 class="name">Pleated skirt</h3>
+            <small class="type">clothes</small>
+            <div class="price"><span>480 EGP</span></div>
+          </div>
+          <div class="card-button">
+            <button>Add to cart</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <img src="access-3.jpeg" alt="Silk scarf">
+          </div>
+          <div class="card-info">
+            <h3 class="name">Silk scarf</h3>
+            <small class="type">accessories</small>
+            <div class="price"><span>300 EGP</span></div>
+          </div>
+          <div class="card-button">
+            <button>Add to cart</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <img src="clothes4.jpeg" alt="Beige coat">
+            <div class="soldout">Out of stock</div>
+          </div>
+          <div class="card-info">
+            <h3 class="name">Beige coat</h3>
+            <small class="type">clothes</small>
+            <div class="price"><span>1800 EGP</span></div>
+          </div>
+          <div class="card-button">
+            <button class="soldout">Out of stock</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <img src="heels-4.jpeg" alt="Satin pumps">
+          </div>
+          <div class="card-info">
+            <h3 class="name">Satin pumps</h3>
+            <small class="type">heels</small>
+            <div class="price"><span>700 EGP</span></div>
+          </div>
+          <div class="card-button">
+            <button>Add to cart</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <img src="bage-4.jpeg" alt="Clutch bag">
+          </div>
+          <div class="card-info">
+            <h3 class="name">Clutch bag</h3>
+            <small class="type">bags</small>
+            <div class="price"><span>650 EGP</span></div>
+          </div>
+          <div class="card-button">
+            <button>Add to cart</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <img src="access-4.jpeg" alt="Gold bracelet">
+            <div class="persent">-15%</div>
+          </div>
+          <div class="card-info">
+            <h3 class="name">Gold bracelet</h3>
+            <small class="type">accessories</small>
+            <div class="price">
+              <span class="del"><del>420 EGP</del></span>
+              <span>350 EGP</span>
+            </div>
+          </div>
+          <div class="card-button">
+            <button>Add to cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="about" id="about">
+    <div class="about-container">
+
+      <div class="about-image">
+        <img src="adout-image.jpeg" alt="Flona model">
+      </div>
+
+      <div class="about-text">
+        <h2>About Flona</h2>
+        <p>Flona is a fashion brand that gives you everything you need to look great: clothes, bags, heels and
+          accessories in warm burgundy and beige tones.</p>
+        <p>We choose every piece ourselves, keep our prices fair, and deliver your order with care.</p>
+      </div>
+
+    </div>
+  </section>
+  <section id="cart">
+    <div class="cart-container">
+      <div class="cart-box">
+        <div class="section-title">
+          <h2>My cart</h2>
+        </div>
+        <p id="emptyMsg">Your cart is empty.</p>
+        <div id="cartList"></div>
+        <h3 id="total">Total: 0 EGP</h3>
+        <button id="clearBtn">Clear cart</button>
+      </div>
+
+      <div class="checkout-box">
+        <div class="section-title">
+          <h2>Checkout</h2>
+        </div>
+        <div class="form">
+          <input type="text" id="name" placeholder="Full name">
+          <input type="text" id="email" placeholder="name@email.com">
+          <input type="text" id="phone" placeholder="enter number">
+          <select id="payment">
+            <option>Cash on delivery</option>
+            <option>Credit card</option>
+            <option>Vodafone Cash</option>
+          </select>
+          <p id="error"></p>
+          <button id="confirmBtn">Confirm order</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <section id="reviews">
+    <div class=" review-container">
+      <div class="review-form">
+        <div class="section-title">
+          <h2>Reviews</h2>
+        </div>
+        <div class="form">
+          <input type="text" id="revName" placeholder="Your name">
+          <textarea id="revText" rows="3" placeholder="Write your review"></textarea>
+          <button id="reviewBtn">Post review</button>
+        </div>
+      </div>
+
+      <div class="review-list" id="reviewList">
+        <p class="review"><b>Mariam:</b> Lovely bag, the color is exactly like the photo.</p>
+      </div>
+
+    </div>
+  </section>
+  <section class="contact" id="contact">
+    <div class="section-container">
+      <div class="section-title">
+        <h2>Contact us</h2>
+        <p>Message us on any of these:</p>
+      </div>
+      <div class="links">
+        <a href="https://wa.me/+201098199455?text=hi and welcome">WhatsApp</a>
+        <a href="https://t.me/username">Telegram</a>
+        <a href="tel:+201098199455">call</a>
+  </section>
+  <script src="script.js"></script>
+</body>
+
+</html>
